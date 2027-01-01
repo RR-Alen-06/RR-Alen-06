@@ -120,7 +120,7 @@
 <!-- STATS:START -->
 <p align="center">
   <img src="https://img.shields.io/badge/Total%20Contributions-1%2C691-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="Total Contributions" />
-  <img src="https://img.shields.io/badge/2026%20Contributions-1%2C690-10b981?style=for-the-badge&logo=githubactions&logoColor=white" alt="2026 Contributions" />
+  <img src="https://img.shields.io/badge/2027%20Contributions-0-10b981?style=for-the-badge&logo=githubactions&logoColor=white" alt="2027 Contributions" />
   <img src="https://img.shields.io/badge/Current%20Streak-0%20Days-38bdf8?style=for-the-badge&logo=speedtest&logoColor=white" alt="Current Streak" />
   <img src="https://img.shields.io/badge/Merged%20PRs-168-c084fc?style=for-the-badge&logo=git&logoColor=white" alt="Merged PRs" />
   <img src="https://img.shields.io/badge/Peak%20Day-90%20in%201%20Day-f59e0b?style=for-the-badge&logo=fire&logoColor=white" alt="Peak Day" />
